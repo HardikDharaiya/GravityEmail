@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f8f9fa; /* Light Gray */
+  --color-foreground: #212529; /* Dark Gray */
+}
+
+/* Base styles for the entire application */
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-montserrat), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
